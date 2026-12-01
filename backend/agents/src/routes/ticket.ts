@@ -308,7 +308,7 @@ export function ticketRoute(fastify: FastifyInstance) {
       tickettype_group_id: '-1',
       summary: body.summary,
       details_html,
-      category_1: 'Notifications and alerts>Monitoring alert',
+      category_1: 'Questions and requests>Awaiting triage',
       impact: body.impact,
       urgency,
       donotapplytemplateintheapi: true,
